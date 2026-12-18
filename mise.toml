@@ -6,6 +6,7 @@ pulumi = '3.183.0'
 yarn = '1.22.22'
 dotnet = '8'
 shellcheck = '0.10.0'
+zizmor = '1.33.1'
 
 [settings]
 experimental = true
