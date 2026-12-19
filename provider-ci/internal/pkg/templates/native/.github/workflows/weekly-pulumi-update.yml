@@ -37,7 +37,7 @@ jobs:
         owner: ${{ github.repository_owner }}
 #{{- end }}#
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     - name: Update Pulumi/Pulumi

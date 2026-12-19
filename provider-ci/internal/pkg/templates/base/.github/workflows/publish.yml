@@ -203,7 +203,7 @@ jobs:
         SIGNING_PASSWORD: ${{ secrets.JAVA_SIGNING_PASSWORD }}
         NUGET_PUBLISH_KEY: ${{ secrets.NUGET_PUBLISH_KEY }}
     - name: Download Go SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: go
     - uses: pulumi/publish-go-sdk-action@v1
@@ -304,7 +304,7 @@ jobs:
 #{{- end }}#
     permissions:
       contents: write
-    uses: ./.github/workflows/verify-release.yml
+    uses: $/.github/workflows/verify-release.yml
     secrets: inherit
     with:
       providerVersion: ${{ inputs.version }}

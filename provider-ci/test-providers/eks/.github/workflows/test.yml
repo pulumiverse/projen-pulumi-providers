@@ -78,25 +78,25 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Download bin
-      uses: ./.github/actions/download-provider
+      uses: $/.github/actions/download-provider
     - name: Download nodejs SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: nodejs
     - name: Download python SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: python
     - name: Download dotnet SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: dotnet
     - name: Download go SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: go
     - name: Download java SDK
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: java
     - name: Restore makefile progress

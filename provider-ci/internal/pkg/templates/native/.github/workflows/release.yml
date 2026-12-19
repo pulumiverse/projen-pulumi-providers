@@ -46,7 +46,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         cache: 'true'
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
@@ -218,11 +218,11 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     - name: Download Provider Binary
-      uses: ./.github/actions/download-provider
+      uses: $/.github/actions/download-provider
     #{{- if .Config.CheckoutSubmodules }}#
     - name: Initialize submodules
       run: make init_submodules
@@ -306,14 +306,14 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     - name: Download Provider Binary
-      uses: ./.github/actions/download-provider
+      uses: $/.github/actions/download-provider
     - name: Download SDK
       if: ${{ matrix.language != 'yaml' }}
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: ${{ matrix.language }}
     - name: Update path
@@ -445,7 +445,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     #{{- if ne .Config.Provider "aws-native" }}#
@@ -526,7 +526,7 @@ jobs:
         repository: pulumi/scripts
     - run: echo "ci-scripts" >> .git/info/exclude
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     - name: Download python SDK
@@ -601,7 +601,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     - name: Download java SDK
@@ -713,7 +713,7 @@ jobs:
         persist-credentials: false
         lfs: true
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     #{{- if .Config.GCP }}#
@@ -772,7 +772,7 @@ jobs:
         persist-credentials: false
         lfs: true
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: #{{ if .Config.GitHubApp.Enabled }}#${{ steps.app-auth.outputs.token }}#{{ else }}#${{ secrets.PULUMI_PROVIDER_AUTOMATION_TOKEN }}#{{ end }}#
     #{{- if .Config.GCP }}#

@@ -176,4 +176,4 @@ jobs:
 #{{- end }}#
 
     - name: Upload artifacts
-      uses: ./.github/actions/upload-prerequisites
+      uses: $/.github/actions/upload-prerequisites
