@@ -60,7 +60,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         cache: 'true'
         github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -188,11 +188,11 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Download Provider Binary
-      uses: ./.github/actions/download-provider
+      uses: $/.github/actions/download-provider
     - name: Generate SDK
       run: make generate_${{ matrix.language }}
     - name: Build SDK
@@ -290,14 +290,14 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Download Provider Binary
-      uses: ./.github/actions/download-provider
+      uses: $/.github/actions/download-provider
     - name: Download SDK
       if: ${{ matrix.language != 'yaml' }}
-      uses: ./.github/actions/download-sdk
+      uses: $/.github/actions/download-sdk
       with:
         language: ${{ matrix.language }}
     - name: Update path
@@ -359,7 +359,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Clear GitHub Actions Ubuntu runner disk space
@@ -436,7 +436,7 @@ jobs:
         repository: pulumi/scripts
     - run: echo "ci-scripts" >> .git/info/exclude
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Download python SDK
@@ -489,5 +489,5 @@ jobs:
         SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
   lint:
     name: lint
-    uses: ./.github/workflows/lint.yml
+    uses: $/.github/workflows/lint.yml
     secrets: inherit

@@ -8,14 +8,22 @@ paths:
   ".github/workflows/build_provider.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/build_sdk.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/lint.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
 
   ".github/workflows/license.yml":
     ignore:
@@ -36,10 +44,16 @@ paths:
   ".github/workflows/master.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/prerequisites.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/pull-request.yml":
     ignore:
@@ -52,38 +66,66 @@ paths:
   ".github/workflows/run-acceptance-tests.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/test.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
 
   ".github/workflows/build.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/prerelease.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/release.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/publish.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/weekly-pulumi-update.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
 
   ".github/workflows/nightly-sdk-generation.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
 
+  ".github/workflows/nightly-test.yml":
+    ignore:
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
+
   ".github/workflows/main.yml":
     ignore:
       - 'property ".*" is not defined in object type {}'
+      # actionlint does not yet recognize GitHub's self-repository action syntax.
+      - 'specifying action "\$/\.github/actions/.*" in invalid format because ref is missing'
+      - 'reusable workflow call "\$/\.github/workflows/.*" at'
 
   ".github/workflows/verify-release.yml":
     ignore:
