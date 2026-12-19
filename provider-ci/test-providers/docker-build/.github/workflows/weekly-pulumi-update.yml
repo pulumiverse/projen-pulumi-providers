@@ -52,7 +52,7 @@ jobs:
         private-key: ${{ secrets.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Update Pulumi/Pulumi

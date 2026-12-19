@@ -91,4 +91,4 @@ jobs:
         CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
     - name: Upload artifacts
-      uses: ./.github/actions/upload-prerequisites
+      uses: $/.github/actions/upload-prerequisites

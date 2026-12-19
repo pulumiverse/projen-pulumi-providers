@@ -38,7 +38,7 @@ jobs:
         persist-credentials: false
         ref: ${{ env.PR_COMMIT_SHA }}
     - name: Setup Tools
-      uses: ./.github/actions/setup-tools
+      uses: $/.github/actions/setup-tools
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Disarm go:embed directives to enable linters that compile source code

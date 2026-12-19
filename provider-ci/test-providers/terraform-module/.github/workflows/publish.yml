@@ -141,7 +141,7 @@ jobs:
     needs: publish
     permissions:
       contents: write
-    uses: ./.github/workflows/verify-release.yml
+    uses: $/.github/workflows/verify-release.yml
     secrets: inherit
     with:
       providerVersion: ${{ inputs.version }}
